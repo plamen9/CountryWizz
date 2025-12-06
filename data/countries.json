@@ -1,0 +1,2444 @@
+{
+  "countries": [
+    {
+      "name": "Afghanistan",
+      "capital": "Kabul",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/af.svg",
+      "capitalImage": "assets/images/capitals/af-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Albania",
+      "capital": "Tirana",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/al.svg",
+      "capitalImage": "assets/images/capitals/al-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Algeria",
+      "capital": "Algiers",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/dz.svg",
+      "capitalImage": "assets/images/capitals/dz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "American Samoa",
+      "capital": "Pago Pago",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/as.svg",
+      "capitalImage": "assets/images/capitals/as-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Andorra",
+      "capital": "Andorra la Vella",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ad.svg",
+      "capitalImage": "assets/images/capitals/ad-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Angola",
+      "capital": "Luanda",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ao.svg",
+      "capitalImage": "assets/images/capitals/ao-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Anguilla",
+      "capital": "The Valley",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ai.svg",
+      "capitalImage": "assets/images/capitals/ai-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Antarctica",
+      "capital": "N/A",
+      "continent": "Antarctica",
+      "flagImage": "assets/images/flags/aq.svg",
+      "capitalImage": "assets/images/capitals/aq-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "capital": "Saint John's",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ag.svg",
+      "capitalImage": "assets/images/capitals/ag-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Argentina",
+      "capital": "Buenos Aires",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/ar.svg",
+      "capitalImage": "assets/images/capitals/ar-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Armenia",
+      "capital": "Yerevan",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/am.svg",
+      "capitalImage": "assets/images/capitals/am-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Aruba",
+      "capital": "Oranjestad",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/aw.svg",
+      "capitalImage": "assets/images/capitals/aw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Australia",
+      "capital": "Canberra",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/au.svg",
+      "capitalImage": "assets/images/capitals/au-capital.jpg",
+      "airlines": [
+        {
+          "name": "Qantas Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Virgin Australia",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Jetstar Airways",
+          "logo": "assets/images/airlines/australia-jetstar-airways.svg"
+        }
+      ]
+    },
+    {
+      "name": "Austria",
+      "capital": "Vienna",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/at.svg",
+      "capitalImage": "assets/images/capitals/at-capital.jpg",
+      "airlines": [
+        {
+          "name": "Austrian Airlines",
+          "logo": "assets/images/airlines/austria-austrian-airlines.svg"
+        }
+      ]
+    },
+    {
+      "name": "Azerbaijan",
+      "capital": "Baku",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/az.svg",
+      "capitalImage": "assets/images/capitals/az-capital.jpg",
+      "airlines": [
+        {
+          "name": "Azerbaijan Airlines",
+          "logo": "assets/images/airlines/azerbaijan-azerbaijan-airlines.svg"
+        }
+      ]
+    },
+    {
+      "name": "Bahamas",
+      "capital": "Nassau",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/bs.svg",
+      "capitalImage": "assets/images/capitals/bs-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Bahrain",
+      "capital": "Manama",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/bh.svg",
+      "capitalImage": "assets/images/capitals/bh-capital.jpg",
+      "airlines": [
+        {
+          "name": "Gulf Air",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/bd.svg",
+      "capitalImage": "assets/images/capitals/bd-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Barbados",
+      "capital": "Bridgetown",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/bb.svg",
+      "capitalImage": "assets/images/capitals/bb-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Belarus",
+      "capital": "Minsk",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/by.svg",
+      "capitalImage": "assets/images/capitals/by-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Belgium",
+      "capital": "Brussels",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/be.svg",
+      "capitalImage": "assets/images/capitals/be-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Belize",
+      "capital": "Belmopan",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/bz.svg",
+      "capitalImage": "assets/images/capitals/bz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Benin",
+      "capital": "Porto-Novo",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/bj.svg",
+      "capitalImage": "assets/images/capitals/bj-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Bermuda",
+      "capital": "Hamilton",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/bm.svg",
+      "capitalImage": "assets/images/capitals/bm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Bhutan",
+      "capital": "Thimphu",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/bt.svg",
+      "capitalImage": "assets/images/capitals/bt-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Bolivia",
+      "capital": "Sucre",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/bo.svg",
+      "capitalImage": "assets/images/capitals/bo-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "capital": "Sarajevo",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ba.svg",
+      "capitalImage": "assets/images/capitals/ba-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Botswana",
+      "capital": "Gaborone",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/bw.svg",
+      "capitalImage": "assets/images/capitals/bw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Bouvet Island",
+      "capital": "N/A",
+      "continent": "Antarctica",
+      "flagImage": "assets/images/flags/bv.svg",
+      "capitalImage": "assets/images/capitals/bv-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Brazil",
+      "capital": "Brasília",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/br.svg",
+      "capitalImage": "assets/images/capitals/br-capital.jpg",
+      "airlines": [
+        {
+          "name": "Azul Brazilian",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "British Indian Ocean Territory",
+      "capital": "Diego Garcia",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/io.svg",
+      "capitalImage": "assets/images/capitals/io-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "British Virgin Islands",
+      "capital": "Road Town",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/vg.svg",
+      "capitalImage": "assets/images/capitals/vg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Brunei",
+      "capital": "Bandar Seri Begawan",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/bn.svg",
+      "capitalImage": "assets/images/capitals/bn-capital.jpg",
+      "airlines": [
+        {
+          "name": "Royal Brunei Airlines",
+          "logo": "assets/images/airlines/brunei-royal-brunei-airlines.svg"
+        }
+      ]
+    },
+    {
+      "name": "Bulgaria",
+      "capital": "Sofia",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/bg.svg",
+      "capitalImage": "assets/images/capitals/bg-capital.jpg",
+      "airlines": [
+        {
+          "name": "Bulgaria Air",
+          "logo": "assets/images/airlines/bulgaria-bulgaria-air.svg"
+        }
+      ]
+    },
+    {
+      "name": "Burkina Faso",
+      "capital": "Ouagadougou",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/bf.svg",
+      "capitalImage": "assets/images/capitals/bf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Burundi",
+      "capital": "Gitega",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/bi.svg",
+      "capitalImage": "assets/images/capitals/bi-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cambodia",
+      "capital": "Phnom Penh",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/kh.svg",
+      "capitalImage": "assets/images/capitals/kh-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cameroon",
+      "capital": "Yaoundé",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/cm.svg",
+      "capitalImage": "assets/images/capitals/cm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Canada",
+      "capital": "Ottawa",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ca.svg",
+      "capitalImage": "assets/images/capitals/ca-capital.jpg",
+      "airlines": [
+        {
+          "name": "Air Canada",
+          "logo": "assets/images/airlines/canada-air-canada.svg"
+        },
+        {
+          "name": "Porter Airlines",
+          "logo": "assets/images/airlines/canada-porter-airlines.svg"
+        },
+        {
+          "name": "Air Transat",
+          "logo": "assets/images/airlines/canada-air-transat.svg"
+        },
+        {
+          "name": "WestJet",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Air Canada rouge",
+          "logo": "assets/images/airlines/canada-air-canada-rouge.svg"
+        }
+      ]
+    },
+    {
+      "name": "Cape Verde",
+      "capital": "Praia",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/cv.svg",
+      "capitalImage": "assets/images/capitals/cv-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Caribbean Netherlands",
+      "capital": "Kralendijk",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/bq.svg",
+      "capitalImage": "assets/images/capitals/bq-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cayman Islands",
+      "capital": "George Town",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ky.svg",
+      "capitalImage": "assets/images/capitals/ky-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Central African Republic",
+      "capital": "Bangui",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/cf.svg",
+      "capitalImage": "assets/images/capitals/cf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Chad",
+      "capital": "N'Djamena",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/td.svg",
+      "capitalImage": "assets/images/capitals/td-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Chile",
+      "capital": "Santiago",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/cl.svg",
+      "capitalImage": "assets/images/capitals/cl-capital.jpg",
+      "airlines": [
+        {
+          "name": "LATAM",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "JetSMART Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "SKY Airline",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "China",
+      "capital": "Beijing",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/cn.svg",
+      "capitalImage": "assets/images/capitals/cn-capital.jpg",
+      "airlines": [
+        {
+          "name": "Hainan Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "China Southern Airlines",
+          "logo": "assets/images/airlines/china-china-southern-airlines.svg"
+        }
+      ]
+    },
+    {
+      "name": "Christmas Island",
+      "capital": "Flying Fish Cove",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/cx.svg",
+      "capitalImage": "assets/images/capitals/cx-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cocos (Keeling) Islands",
+      "capital": "West Island",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/cc.svg",
+      "capitalImage": "assets/images/capitals/cc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Colombia",
+      "capital": "Bogotá",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/co.svg",
+      "capitalImage": "assets/images/capitals/co-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Comoros",
+      "capital": "Moroni",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/km.svg",
+      "capitalImage": "assets/images/capitals/km-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cook Islands",
+      "capital": "Avarua",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/ck.svg",
+      "capitalImage": "assets/images/capitals/ck-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Costa Rica",
+      "capital": "San José",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/cr.svg",
+      "capitalImage": "assets/images/capitals/cr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Croatia",
+      "capital": "Zagreb",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/hr.svg",
+      "capitalImage": "assets/images/capitals/hr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cuba",
+      "capital": "Havana",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/cu.svg",
+      "capitalImage": "assets/images/capitals/cu-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Curaçao",
+      "capital": "Willemstad",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/cw.svg",
+      "capitalImage": "assets/images/capitals/cw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Cyprus",
+      "capital": "Nicosia",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/cy.svg",
+      "capitalImage": "assets/images/capitals/cy-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Czechia",
+      "capital": "Prague",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/cz.svg",
+      "capitalImage": "assets/images/capitals/cz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "DR Congo",
+      "capital": "Kinshasa",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/cd.svg",
+      "capitalImage": "assets/images/capitals/cd-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Denmark",
+      "capital": "Copenhagen",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/dk.svg",
+      "capitalImage": "assets/images/capitals/dk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Djibouti",
+      "capital": "Djibouti",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/dj.svg",
+      "capitalImage": "assets/images/capitals/dj-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Dominica",
+      "capital": "Roseau",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/dm.svg",
+      "capitalImage": "assets/images/capitals/dm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Dominican Republic",
+      "capital": "Santo Domingo",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/do.svg",
+      "capitalImage": "assets/images/capitals/do-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Ecuador",
+      "capital": "Quito",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/ec.svg",
+      "capitalImage": "assets/images/capitals/ec-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Egypt",
+      "capital": "Cairo",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/eg.svg",
+      "capitalImage": "assets/images/capitals/eg-capital.jpg",
+      "airlines": [
+        {
+          "name": "Egyptair",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "El Salvador",
+      "capital": "San Salvador",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/sv.svg",
+      "capitalImage": "assets/images/capitals/sv-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Equatorial Guinea",
+      "capital": "Malabo",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/gq.svg",
+      "capitalImage": "assets/images/capitals/gq-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Eritrea",
+      "capital": "Asmara",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/er.svg",
+      "capitalImage": "assets/images/capitals/er-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Estonia",
+      "capital": "Tallinn",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ee.svg",
+      "capitalImage": "assets/images/capitals/ee-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Eswatini",
+      "capital": "Mbabane",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/sz.svg",
+      "capitalImage": "assets/images/capitals/sz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Ethiopia",
+      "capital": "Addis Ababa",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/et.svg",
+      "capitalImage": "assets/images/capitals/et-capital.jpg",
+      "airlines": [
+        {
+          "name": "Ethiopian Airlines",
+          "logo": "assets/images/airlines/ethiopia-ethiopian-airlines.svg"
+        }
+      ]
+    },
+    {
+      "name": "Falkland Islands",
+      "capital": "Stanley",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/fk.svg",
+      "capitalImage": "assets/images/capitals/fk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Faroe Islands",
+      "capital": "Tórshavn",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/fo.svg",
+      "capitalImage": "assets/images/capitals/fo-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Fiji",
+      "capital": "Suva",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/fj.svg",
+      "capitalImage": "assets/images/capitals/fj-capital.jpg",
+      "airlines": [
+        {
+          "name": "Fiji Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Finland",
+      "capital": "Helsinki",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/fi.svg",
+      "capitalImage": "assets/images/capitals/fi-capital.jpg",
+      "airlines": [
+        {
+          "name": "Finnair",
+          "logo": "assets/images/airlines/finland-finnair.svg"
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "capital": "Paris",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/fr.svg",
+      "capitalImage": "assets/images/capitals/fr-capital.jpg",
+      "airlines": [
+        {
+          "name": "Air France",
+          "logo": "assets/images/airlines/france-air-france.svg"
+        },
+        {
+          "name": "Transavia France",
+          "logo": "assets/images/airlines/france-transavia-france.svg"
+        }
+      ]
+    },
+    {
+      "name": "French Guiana",
+      "capital": "Cayenne",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/gf.svg",
+      "capitalImage": "assets/images/capitals/gf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "French Polynesia",
+      "capital": "Papeetē",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/pf.svg",
+      "capitalImage": "assets/images/capitals/pf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "French Southern and Antarctic Lands",
+      "capital": "Port-aux-Français",
+      "continent": "Antarctica",
+      "flagImage": "assets/images/flags/tf.svg",
+      "capitalImage": "assets/images/capitals/tf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Gabon",
+      "capital": "Libreville",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ga.svg",
+      "capitalImage": "assets/images/capitals/ga-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Gambia",
+      "capital": "Banjul",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/gm.svg",
+      "capitalImage": "assets/images/capitals/gm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Georgia",
+      "capital": "Tbilisi",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/ge.svg",
+      "capitalImage": "assets/images/capitals/ge-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Germany",
+      "capital": "Berlin",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/de.svg",
+      "capitalImage": "assets/images/capitals/de-capital.jpg",
+      "airlines": [
+        {
+          "name": "Lufthansa",
+          "logo": "assets/images/airlines/germany-lufthansa.svg"
+        },
+        {
+          "name": "Eurowings",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Ghana",
+      "capital": "Accra",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/gh.svg",
+      "capitalImage": "assets/images/capitals/gh-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Gibraltar",
+      "capital": "Gibraltar",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/gi.svg",
+      "capitalImage": "assets/images/capitals/gi-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Greece",
+      "capital": "Athens",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/gr.svg",
+      "capitalImage": "assets/images/capitals/gr-capital.jpg",
+      "airlines": [
+        {
+          "name": "Aegean Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Greenland",
+      "capital": "Nuuk",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/gl.svg",
+      "capitalImage": "assets/images/capitals/gl-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Grenada",
+      "capital": "St. George's",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/gd.svg",
+      "capitalImage": "assets/images/capitals/gd-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guadeloupe",
+      "capital": "Basse-Terre",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/gp.svg",
+      "capitalImage": "assets/images/capitals/gp-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guam",
+      "capital": "Hagåtña",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/gu.svg",
+      "capitalImage": "assets/images/capitals/gu-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guatemala",
+      "capital": "Guatemala City",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/gt.svg",
+      "capitalImage": "assets/images/capitals/gt-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guernsey",
+      "capital": "St. Peter Port",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/gg.svg",
+      "capitalImage": "assets/images/capitals/gg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guinea",
+      "capital": "Conakry",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/gn.svg",
+      "capitalImage": "assets/images/capitals/gn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guinea-Bissau",
+      "capital": "Bissau",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/gw.svg",
+      "capitalImage": "assets/images/capitals/gw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Guyana",
+      "capital": "Georgetown",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/gy.svg",
+      "capitalImage": "assets/images/capitals/gy-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Haiti",
+      "capital": "Port-au-Prince",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ht.svg",
+      "capitalImage": "assets/images/capitals/ht-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Heard Island and McDonald Islands",
+      "capital": "N/A",
+      "continent": "Antarctica",
+      "flagImage": "assets/images/flags/hm.svg",
+      "capitalImage": "assets/images/capitals/hm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Honduras",
+      "capital": "Tegucigalpa",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/hn.svg",
+      "capitalImage": "assets/images/capitals/hn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Hong Kong",
+      "capital": "City of Victoria",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/hk.svg",
+      "capitalImage": "assets/images/capitals/hk-capital.jpg",
+      "airlines": [
+        {
+          "name": "Cathay Pacific Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Hong Kong Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "HK Express",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Hungary",
+      "capital": "Budapest",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/hu.svg",
+      "capitalImage": "assets/images/capitals/hu-capital.jpg",
+      "airlines": [
+        {
+          "name": "Wizz Air",
+          "logo": "assets/images/airlines/hungary-wizz-air.svg"
+        }
+      ]
+    },
+    {
+      "name": "Iceland",
+      "capital": "Reykjavik",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/is.svg",
+      "capitalImage": "assets/images/capitals/is-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "India",
+      "capital": "New Delhi",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/in.svg",
+      "capitalImage": "assets/images/capitals/in-capital.jpg",
+      "airlines": [
+        {
+          "name": "IndiGo",
+          "logo": "assets/images/airlines/india-indigo.svg"
+        },
+        {
+          "name": "Air India",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "capital": "Jakarta",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/id.svg",
+      "capitalImage": "assets/images/capitals/id-capital.jpg",
+      "airlines": [
+        {
+          "name": "Garuda Indonesia",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Iran",
+      "capital": "Tehran",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/ir.svg",
+      "capitalImage": "assets/images/capitals/ir-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Iraq",
+      "capital": "Baghdad",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/iq.svg",
+      "capitalImage": "assets/images/capitals/iq-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Ireland",
+      "capital": "Dublin",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ie.svg",
+      "capitalImage": "assets/images/capitals/ie-capital.jpg",
+      "airlines": [
+        {
+          "name": "Aer Lingus",
+          "logo": "assets/images/airlines/ireland-aer-lingus.svg"
+        },
+        {
+          "name": "Ryanair",
+          "logo": "assets/images/airlines/ireland-ryanair.png"
+        }
+      ]
+    },
+    {
+      "name": "Isle of Man",
+      "capital": "Douglas",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/im.svg",
+      "capitalImage": "assets/images/capitals/im-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Israel",
+      "capital": "Jerusalem",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/il.svg",
+      "capitalImage": "assets/images/capitals/il-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Italy",
+      "capital": "Rome",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/it.svg",
+      "capitalImage": "assets/images/capitals/it-capital.jpg",
+      "airlines": [
+        {
+          "name": "ITA Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Air Dolomiti",
+          "logo": "assets/images/airlines/italy-air-dolomiti.svg"
+        }
+      ]
+    },
+    {
+      "name": "Ivory Coast",
+      "capital": "Yamoussoukro",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ci.svg",
+      "capitalImage": "assets/images/capitals/ci-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Jamaica",
+      "capital": "Kingston",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/jm.svg",
+      "capitalImage": "assets/images/capitals/jm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Japan",
+      "capital": "Tokyo",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/jp.svg",
+      "capitalImage": "assets/images/capitals/jp-capital.jpg",
+      "airlines": [
+        {
+          "name": "ANA All Nippon Airways",
+          "logo": "assets/images/airlines/japan-ana-all-nippon-airways.svg"
+        },
+        {
+          "name": "Japan Airlines",
+          "logo": "assets/images/airlines/japan-japan-airlines.svg"
+        },
+        {
+          "name": "StarFlyer",
+          "logo": "assets/images/airlines/japan-starflyer.svg"
+        }
+      ]
+    },
+    {
+      "name": "Jersey",
+      "capital": "Saint Helier",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/je.svg",
+      "capitalImage": "assets/images/capitals/je-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Jordan",
+      "capital": "Amman",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/jo.svg",
+      "capitalImage": "assets/images/capitals/jo-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Kazakhstan",
+      "capital": "Astana",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/kz.svg",
+      "capitalImage": "assets/images/capitals/kz-capital.jpg",
+      "airlines": [
+        {
+          "name": "Air Astana",
+          "logo": "assets/images/airlines/kazakhstan-air-astana.svg"
+        },
+        {
+          "name": "FlyArystan",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Kenya",
+      "capital": "Nairobi",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ke.svg",
+      "capitalImage": "assets/images/capitals/ke-capital.jpg",
+      "airlines": [
+        {
+          "name": "Kenya Airways",
+          "logo": "assets/images/airlines/kenya-kenya-airways.svg"
+        }
+      ]
+    },
+    {
+      "name": "Kiribati",
+      "capital": "South Tarawa",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/ki.svg",
+      "capitalImage": "assets/images/capitals/ki-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Kosovo",
+      "capital": "Pristina",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/xk.svg",
+      "capitalImage": "assets/images/capitals/xk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Kuwait",
+      "capital": "Kuwait City",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/kw.svg",
+      "capitalImage": "assets/images/capitals/kw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Kyrgyzstan",
+      "capital": "Bishkek",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/kg.svg",
+      "capitalImage": "assets/images/capitals/kg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Laos",
+      "capital": "Vientiane",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/la.svg",
+      "capitalImage": "assets/images/capitals/la-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Latvia",
+      "capital": "Riga",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/lv.svg",
+      "capitalImage": "assets/images/capitals/lv-capital.jpg",
+      "airlines": [
+        {
+          "name": "airBaltic",
+          "logo": "assets/images/airlines/latvia-airbaltic.svg"
+        }
+      ]
+    },
+    {
+      "name": "Lebanon",
+      "capital": "Beirut",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/lb.svg",
+      "capitalImage": "assets/images/capitals/lb-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Lesotho",
+      "capital": "Maseru",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ls.svg",
+      "capitalImage": "assets/images/capitals/ls-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Liberia",
+      "capital": "Monrovia",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/lr.svg",
+      "capitalImage": "assets/images/capitals/lr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Libya",
+      "capital": "Tripoli",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ly.svg",
+      "capitalImage": "assets/images/capitals/ly-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Liechtenstein",
+      "capital": "Vaduz",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/li.svg",
+      "capitalImage": "assets/images/capitals/li-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Lithuania",
+      "capital": "Vilnius",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/lt.svg",
+      "capitalImage": "assets/images/capitals/lt-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Luxembourg",
+      "capital": "Luxembourg",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/lu.svg",
+      "capitalImage": "assets/images/capitals/lu-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Macau",
+      "capital": "N/A",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/mo.svg",
+      "capitalImage": "assets/images/capitals/mo-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Madagascar",
+      "capital": "Antananarivo",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/mg.svg",
+      "capitalImage": "assets/images/capitals/mg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Malawi",
+      "capital": "Lilongwe",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/mw.svg",
+      "capitalImage": "assets/images/capitals/mw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Malaysia",
+      "capital": "Kuala Lumpur",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/my.svg",
+      "capitalImage": "assets/images/capitals/my-capital.jpg",
+      "airlines": [
+        {
+          "name": "Malaysia Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "AirAsia",
+          "logo": "assets/images/airlines/malaysia-airasia.svg"
+        }
+      ]
+    },
+    {
+      "name": "Maldives",
+      "capital": "Malé",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/mv.svg",
+      "capitalImage": "assets/images/capitals/mv-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Mali",
+      "capital": "Bamako",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ml.svg",
+      "capitalImage": "assets/images/capitals/ml-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Malta",
+      "capital": "Valletta",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/mt.svg",
+      "capitalImage": "assets/images/capitals/mt-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Marshall Islands",
+      "capital": "Majuro",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/mh.svg",
+      "capitalImage": "assets/images/capitals/mh-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Martinique",
+      "capital": "Fort-de-France",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/mq.svg",
+      "capitalImage": "assets/images/capitals/mq-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Mauritania",
+      "capital": "Nouakchott",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/mr.svg",
+      "capitalImage": "assets/images/capitals/mr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Mauritius",
+      "capital": "Port Louis",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/mu.svg",
+      "capitalImage": "assets/images/capitals/mu-capital.jpg",
+      "airlines": [
+        {
+          "name": "Air Mauritius",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Mayotte",
+      "capital": "Mamoudzou",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/yt.svg",
+      "capitalImage": "assets/images/capitals/yt-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Mexico",
+      "capital": "Mexico City",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/mx.svg",
+      "capitalImage": "assets/images/capitals/mx-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Micronesia",
+      "capital": "Palikir",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/fm.svg",
+      "capitalImage": "assets/images/capitals/fm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Moldova",
+      "capital": "Chișinău",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/md.svg",
+      "capitalImage": "assets/images/capitals/md-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Monaco",
+      "capital": "Monaco",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/mc.svg",
+      "capitalImage": "assets/images/capitals/mc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Mongolia",
+      "capital": "Ulan Bator",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/mn.svg",
+      "capitalImage": "assets/images/capitals/mn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Montenegro",
+      "capital": "Podgorica",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/me.svg",
+      "capitalImage": "assets/images/capitals/me-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Montserrat",
+      "capital": "Plymouth",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ms.svg",
+      "capitalImage": "assets/images/capitals/ms-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Morocco",
+      "capital": "Rabat",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ma.svg",
+      "capitalImage": "assets/images/capitals/ma-capital.jpg",
+      "airlines": [
+        {
+          "name": "Royal Air Maroc",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Mozambique",
+      "capital": "Maputo",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/mz.svg",
+      "capitalImage": "assets/images/capitals/mz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Myanmar",
+      "capital": "Naypyidaw",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/mm.svg",
+      "capitalImage": "assets/images/capitals/mm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Namibia",
+      "capital": "Windhoek",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/na.svg",
+      "capitalImage": "assets/images/capitals/na-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Nauru",
+      "capital": "Yaren",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/nr.svg",
+      "capitalImage": "assets/images/capitals/nr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Nepal",
+      "capital": "Kathmandu",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/np.svg",
+      "capitalImage": "assets/images/capitals/np-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Netherlands",
+      "capital": "Amsterdam",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/nl.svg",
+      "capitalImage": "assets/images/capitals/nl-capital.jpg",
+      "airlines": [
+        {
+          "name": "KLM Royal Dutch Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "New Caledonia",
+      "capital": "Nouméa",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/nc.svg",
+      "capitalImage": "assets/images/capitals/nc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "New Zealand",
+      "capital": "Wellington",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/nz.svg",
+      "capitalImage": "assets/images/capitals/nz-capital.jpg",
+      "airlines": [
+        {
+          "name": "Air New Zealand",
+          "logo": "assets/images/airlines/new-zealand-air-new-zealand.svg"
+        }
+      ]
+    },
+    {
+      "name": "Nicaragua",
+      "capital": "Managua",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/ni.svg",
+      "capitalImage": "assets/images/capitals/ni-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Niger",
+      "capital": "Niamey",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ne.svg",
+      "capitalImage": "assets/images/capitals/ne-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Nigeria",
+      "capital": "Abuja",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ng.svg",
+      "capitalImage": "assets/images/capitals/ng-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Niue",
+      "capital": "Alofi",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/nu.svg",
+      "capitalImage": "assets/images/capitals/nu-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Norfolk Island",
+      "capital": "Kingston",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/nf.svg",
+      "capitalImage": "assets/images/capitals/nf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "North Korea",
+      "capital": "Pyongyang",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/kp.svg",
+      "capitalImage": "assets/images/capitals/kp-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "North Macedonia",
+      "capital": "Skopje",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/mk.svg",
+      "capitalImage": "assets/images/capitals/mk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Northern Mariana Islands",
+      "capital": "Saipan",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/mp.svg",
+      "capitalImage": "assets/images/capitals/mp-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Norway",
+      "capital": "Oslo",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/no.svg",
+      "capitalImage": "assets/images/capitals/no-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Oman",
+      "capital": "Muscat",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/om.svg",
+      "capitalImage": "assets/images/capitals/om-capital.jpg",
+      "airlines": [
+        {
+          "name": "Oman Air",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Pakistan",
+      "capital": "Islamabad",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/pk.svg",
+      "capitalImage": "assets/images/capitals/pk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Palau",
+      "capital": "Ngerulmud",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/pw.svg",
+      "capitalImage": "assets/images/capitals/pw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Palestine",
+      "capital": "Ramallah",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/ps.svg",
+      "capitalImage": "assets/images/capitals/ps-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Panama",
+      "capital": "Panama City",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/pa.svg",
+      "capitalImage": "assets/images/capitals/pa-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Papua New Guinea",
+      "capital": "Port Moresby",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/pg.svg",
+      "capitalImage": "assets/images/capitals/pg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Paraguay",
+      "capital": "Asunción",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/py.svg",
+      "capitalImage": "assets/images/capitals/py-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Peru",
+      "capital": "Lima",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/pe.svg",
+      "capitalImage": "assets/images/capitals/pe-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Philippines",
+      "capital": "Manila",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/ph.svg",
+      "capitalImage": "assets/images/capitals/ph-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Pitcairn Islands",
+      "capital": "Adamstown",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/pn.svg",
+      "capitalImage": "assets/images/capitals/pn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Poland",
+      "capital": "Warsaw",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/pl.svg",
+      "capitalImage": "assets/images/capitals/pl-capital.jpg",
+      "airlines": [
+        {
+          "name": "LOT Polish",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Portugal",
+      "capital": "Lisbon",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/pt.svg",
+      "capitalImage": "assets/images/capitals/pt-capital.jpg",
+      "airlines": [
+        {
+          "name": "TAP Portugal",
+          "logo": "assets/images/airlines/portugal-tap-portugal.svg"
+        }
+      ]
+    },
+    {
+      "name": "Puerto Rico",
+      "capital": "San Juan",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/pr.svg",
+      "capitalImage": "assets/images/capitals/pr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Qatar",
+      "capital": "Doha",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/qa.svg",
+      "capitalImage": "assets/images/capitals/qa-capital.jpg",
+      "airlines": [
+        {
+          "name": "Qatar Airways",
+          "logo": "assets/images/airlines/qatar-qatar-airways.svg"
+        }
+      ]
+    },
+    {
+      "name": "Republic of the Congo",
+      "capital": "Brazzaville",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/cg.svg",
+      "capitalImage": "assets/images/capitals/cg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Romania",
+      "capital": "Bucharest",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ro.svg",
+      "capitalImage": "assets/images/capitals/ro-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Russia",
+      "capital": "Moscow",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ru.svg",
+      "capitalImage": "assets/images/capitals/ru-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Rwanda",
+      "capital": "Kigali",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/rw.svg",
+      "capitalImage": "assets/images/capitals/rw-capital.jpg",
+      "airlines": [
+        {
+          "name": "RwandAir",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Réunion",
+      "capital": "Saint-Denis",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/re.svg",
+      "capitalImage": "assets/images/capitals/re-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Barthélemy",
+      "capital": "Gustavia",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/bl.svg",
+      "capitalImage": "assets/images/capitals/bl-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "capital": "Jamestown",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/sh.svg",
+      "capitalImage": "assets/images/capitals/sh-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "capital": "Basseterre",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/kn.svg",
+      "capitalImage": "assets/images/capitals/kn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Lucia",
+      "capital": "Castries",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/lc.svg",
+      "capitalImage": "assets/images/capitals/lc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Martin",
+      "capital": "Marigot",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/mf.svg",
+      "capitalImage": "assets/images/capitals/mf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Pierre and Miquelon",
+      "capital": "Saint-Pierre",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/pm.svg",
+      "capitalImage": "assets/images/capitals/pm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "capital": "Kingstown",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/vc.svg",
+      "capitalImage": "assets/images/capitals/vc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Samoa",
+      "capital": "Apia",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/ws.svg",
+      "capitalImage": "assets/images/capitals/ws-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "San Marino",
+      "capital": "City of San Marino",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/sm.svg",
+      "capitalImage": "assets/images/capitals/sm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Saudi Arabia",
+      "capital": "Riyadh",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/sa.svg",
+      "capitalImage": "assets/images/capitals/sa-capital.jpg",
+      "airlines": [
+        {
+          "name": "Saudia",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Flynas",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Senegal",
+      "capital": "Dakar",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/sn.svg",
+      "capitalImage": "assets/images/capitals/sn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Serbia",
+      "capital": "Belgrade",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/rs.svg",
+      "capitalImage": "assets/images/capitals/rs-capital.jpg",
+      "airlines": [
+        {
+          "name": "Air Serbia",
+          "logo": "assets/images/airlines/serbia-air-serbia.svg"
+        }
+      ]
+    },
+    {
+      "name": "Seychelles",
+      "capital": "Victoria",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/sc.svg",
+      "capitalImage": "assets/images/capitals/sc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Sierra Leone",
+      "capital": "Freetown",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/sl.svg",
+      "capitalImage": "assets/images/capitals/sl-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Singapore",
+      "capital": "Singapore",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/sg.svg",
+      "capitalImage": "assets/images/capitals/sg-capital.jpg",
+      "airlines": [
+        {
+          "name": "Singapore Airlines",
+          "logo": "assets/images/airlines/singapore-singapore-airlines.svg"
+        },
+        {
+          "name": "Scoot",
+          "logo": "assets/images/airlines/singapore-scoot.svg"
+        },
+        {
+          "name": "Jetstar Asia",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sint Maarten",
+      "capital": "Philipsburg",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/sx.svg",
+      "capitalImage": "assets/images/capitals/sx-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Slovakia",
+      "capital": "Bratislava",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/sk.svg",
+      "capitalImage": "assets/images/capitals/sk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Slovenia",
+      "capital": "Ljubljana",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/si.svg",
+      "capitalImage": "assets/images/capitals/si-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Solomon Islands",
+      "capital": "Honiara",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/sb.svg",
+      "capitalImage": "assets/images/capitals/sb-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Somalia",
+      "capital": "Mogadishu",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/so.svg",
+      "capitalImage": "assets/images/capitals/so-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "South Africa",
+      "capital": "Pretoria",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/za.svg",
+      "capitalImage": "assets/images/capitals/za-capital.jpg",
+      "airlines": [
+        {
+          "name": "South African Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "South Georgia",
+      "capital": "King Edward Point",
+      "continent": "Antarctica",
+      "flagImage": "assets/images/flags/gs.svg",
+      "capitalImage": "assets/images/capitals/gs-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "South Korea",
+      "capital": "Seoul",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/kr.svg",
+      "capitalImage": "assets/images/capitals/kr-capital.jpg",
+      "airlines": [
+        {
+          "name": "Korean Air",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Asiana Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "South Sudan",
+      "capital": "Juba",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ss.svg",
+      "capitalImage": "assets/images/capitals/ss-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Spain",
+      "capital": "Madrid",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/es.svg",
+      "capitalImage": "assets/images/capitals/es-capital.jpg",
+      "airlines": [
+        {
+          "name": "Iberia",
+          "logo": "assets/images/airlines/spain-iberia.svg"
+        },
+        {
+          "name": "Vueling Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Volotea",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Iberia Express",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "capital": "Sri Jayawardenepura Kotte",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/lk.svg",
+      "capitalImage": "assets/images/capitals/lk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Sudan",
+      "capital": "Khartoum",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/sd.svg",
+      "capitalImage": "assets/images/capitals/sd-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Suriname",
+      "capital": "Paramaribo",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/sr.svg",
+      "capitalImage": "assets/images/capitals/sr-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Svalbard and Jan Mayen",
+      "capital": "Longyearbyen",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/sj.svg",
+      "capitalImage": "assets/images/capitals/sj-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Sweden",
+      "capital": "Stockholm",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/se.svg",
+      "capitalImage": "assets/images/capitals/se-capital.jpg",
+      "airlines": [
+        {
+          "name": "SAS Scandinavian",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "capital": "Bern",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ch.svg",
+      "capitalImage": "assets/images/capitals/ch-capital.jpg",
+      "airlines": [
+        {
+          "name": "Swiss International Air Lines",
+          "logo": "assets/images/airlines/switzerland-swiss-international-air-lines.svg"
+        }
+      ]
+    },
+    {
+      "name": "Syria",
+      "capital": "Damascus",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/sy.svg",
+      "capitalImage": "assets/images/capitals/sy-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "capital": "São Tomé",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/st.svg",
+      "capitalImage": "assets/images/capitals/st-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Taiwan",
+      "capital": "Taipei",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/tw.svg",
+      "capitalImage": "assets/images/capitals/tw-capital.jpg",
+      "airlines": [
+        {
+          "name": "EVA Air",
+          "logo": "assets/images/airlines/taiwan-eva-air.svg"
+        },
+        {
+          "name": "STARLUX Airlines",
+          "logo": "assets/images/airlines/taiwan-starlux-airlines.svg"
+        },
+        {
+          "name": "China Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Tajikistan",
+      "capital": "Dushanbe",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/tj.svg",
+      "capitalImage": "assets/images/capitals/tj-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Tanzania",
+      "capital": "Dodoma",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/tz.svg",
+      "capitalImage": "assets/images/capitals/tz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Thailand",
+      "capital": "Bangkok",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/th.svg",
+      "capitalImage": "assets/images/capitals/th-capital.jpg",
+      "airlines": [
+        {
+          "name": "Thai Airways",
+          "logo": "assets/images/airlines/thailand-thai-airways.svg"
+        },
+        {
+          "name": "Bangkok Airways",
+          "logo": "assets/images/airlines/thailand-bangkok-airways.svg"
+        }
+      ]
+    },
+    {
+      "name": "Timor-Leste",
+      "capital": "Dili",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/tl.svg",
+      "capitalImage": "assets/images/capitals/tl-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Togo",
+      "capital": "Lomé",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/tg.svg",
+      "capitalImage": "assets/images/capitals/tg-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Tokelau",
+      "capital": "Fakaofo",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/tk.svg",
+      "capitalImage": "assets/images/capitals/tk-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Tonga",
+      "capital": "Nuku'alofa",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/to.svg",
+      "capitalImage": "assets/images/capitals/to-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "capital": "Port of Spain",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/tt.svg",
+      "capitalImage": "assets/images/capitals/tt-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Tunisia",
+      "capital": "Tunis",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/tn.svg",
+      "capitalImage": "assets/images/capitals/tn-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Turkey",
+      "capital": "Ankara",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/tr.svg",
+      "capitalImage": "assets/images/capitals/tr-capital.jpg",
+      "airlines": [
+        {
+          "name": "Turkish Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "SunExpress",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Turkmenistan",
+      "capital": "Ashgabat",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/tm.svg",
+      "capitalImage": "assets/images/capitals/tm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Turks and Caicos Islands",
+      "capital": "Cockburn Town",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/tc.svg",
+      "capitalImage": "assets/images/capitals/tc-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Tuvalu",
+      "capital": "Funafuti",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/tv.svg",
+      "capitalImage": "assets/images/capitals/tv-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Uganda",
+      "capital": "Kampala",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/ug.svg",
+      "capitalImage": "assets/images/capitals/ug-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Ukraine",
+      "capital": "Kyiv",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ua.svg",
+      "capitalImage": "assets/images/capitals/ua-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "United Arab Emirates",
+      "capital": "Abu Dhabi",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/ae.svg",
+      "capitalImage": "assets/images/capitals/ae-capital.jpg",
+      "airlines": [
+        {
+          "name": "Emirates",
+          "logo": "assets/images/airlines/united-arab-emirates-emirates.svg"
+        },
+        {
+          "name": "Etihad Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "flyDubai",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "capital": "London",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/gb.svg",
+      "capitalImage": "assets/images/capitals/gb-capital.jpg",
+      "airlines": [
+        {
+          "name": "British Airways",
+          "logo": "assets/images/airlines/united-kingdom-british-airways.svg"
+        },
+        {
+          "name": "Virgin Atlantic",
+          "logo": "assets/images/airlines/united-kingdom-virgin-atlantic.svg"
+        },
+        {
+          "name": "EasyJet",
+          "logo": "assets/images/airlines/united-kingdom-easyjet.svg"
+        },
+        {
+          "name": "Jet2.com",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "TUI Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "capital": "Washington, D.C.",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/us.svg",
+      "capitalImage": "assets/images/capitals/us-capital.jpg",
+      "airlines": [
+        {
+          "name": "Delta Air Lines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "United Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "jetBlue Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Alaska Airlines",
+          "logo": "assets/images/airlines/united-states-alaska-airlines.svg"
+        },
+        {
+          "name": "Breeze Airways",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "Southwest Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        },
+        {
+          "name": "American Airlines",
+          "logo": "assets/images/airlines/united-states-american-airlines.svg"
+        },
+        {
+          "name": "Allegiant Air",
+          "logo": "assets/images/airlines/united-states-allegiant-air.svg"
+        },
+        {
+          "name": "Sun Country Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "United States Minor Outlying Islands",
+      "capital": "Washington DC",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/um.svg",
+      "capitalImage": "assets/images/capitals/um-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "United States Virgin Islands",
+      "capital": "Charlotte Amalie",
+      "continent": "North America",
+      "flagImage": "assets/images/flags/vi.svg",
+      "capitalImage": "assets/images/capitals/vi-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Uruguay",
+      "capital": "Montevideo",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/uy.svg",
+      "capitalImage": "assets/images/capitals/uy-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Uzbekistan",
+      "capital": "Tashkent",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/uz.svg",
+      "capitalImage": "assets/images/capitals/uz-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Vanuatu",
+      "capital": "Port Vila",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/vu.svg",
+      "capitalImage": "assets/images/capitals/vu-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Vatican City",
+      "capital": "Vatican City",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/va.svg",
+      "capitalImage": "assets/images/capitals/va-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Venezuela",
+      "capital": "Caracas",
+      "continent": "South America",
+      "flagImage": "assets/images/flags/ve.svg",
+      "capitalImage": "assets/images/capitals/ve-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Vietnam",
+      "capital": "Hanoi",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/vn.svg",
+      "capitalImage": "assets/images/capitals/vn-capital.jpg",
+      "airlines": [
+        {
+          "name": "Vietnam Airlines",
+          "logo": "assets/images/airlines/placeholder.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Wallis and Futuna",
+      "capital": "Mata-Utu",
+      "continent": "Oceania",
+      "flagImage": "assets/images/flags/wf.svg",
+      "capitalImage": "assets/images/capitals/wf-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Western Sahara",
+      "capital": "El Aaiún",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/eh.svg",
+      "capitalImage": "assets/images/capitals/eh-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Yemen",
+      "capital": "Sana'a",
+      "continent": "Asia",
+      "flagImage": "assets/images/flags/ye.svg",
+      "capitalImage": "assets/images/capitals/ye-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Zambia",
+      "capital": "Lusaka",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/zm.svg",
+      "capitalImage": "assets/images/capitals/zm-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Zimbabwe",
+      "capital": "Harare",
+      "continent": "Africa",
+      "flagImage": "assets/images/flags/zw.svg",
+      "capitalImage": "assets/images/capitals/zw-capital.jpg",
+      "airlines": []
+    },
+    {
+      "name": "Åland Islands",
+      "capital": "Mariehamn",
+      "continent": "Europe",
+      "flagImage": "assets/images/flags/ax.svg",
+      "capitalImage": "assets/images/capitals/ax-capital.jpg",
+      "airlines": []
+    }
+  ]
+}

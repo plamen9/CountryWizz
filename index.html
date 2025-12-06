@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CountryWizz - Quiz Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <div>
+                <h1>Welcome to CountryWizz!</h1>
+                <p>Test your knowledge of countries, capitals, flags, and airlines.</p>
+            </div>
+            <div class="header-controls">
+                <div class="scoreboard" aria-live="polite">
+                    <div class="metric-chip metric-chip--correct">
+                        <span class="metric-label">Correct</span>
+                        <span id="correct-count">0</span>
+                    </div>
+                    <div class="metric-chip metric-chip--incorrect">
+                        <span class="metric-label">Incorrect</span>
+                        <span id="incorrect-count">0</span>
+                    </div>
+                    <div class="metric-chip metric-chip--streak">
+                        <span class="metric-label">Streak</span>
+                        <span id="streak-count">0</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button id="view-answers-button" class="pill-button" type="button">View Answers</button>
+                    <button id="reset-button" class="pill-button pill-button--danger" type="button">Reset Quiz</button>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div id="quiz-container">
+                <div id="flashcard" class="flashcard">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front">
+                            <div class="question-media">
+                                <img id="question-image" src="" alt="Question Image" class="hidden">
+                                <img id="question-flag" src="" alt="Question flag" class="question-flag hidden">
+                            </div>
+                            <div id="question-text"></div>
+                            <div id="options-container">
+                                <!-- Options will be injected here -->
+                            </div>
+                        </div>
+                        <div class="flashcard-back">
+                            <h2 id="result-message"></h2>
+                            <p id="answer-details"></p>
+                            <button id="next-button">Next Question</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="map-container">
+                <svg id="world-map" width="960" height="500"></svg>
+            </div>
+        </main>
+        <section id="session-summary" class="session-summary hidden" aria-live="polite">
+            <div class="summary-header">
+                <div>
+                    <h2 id="summary-heading">Answer summary</h2>
+                    <p id="summary-subtitle">Review each response once you finish the quiz.</p>
+                </div>
+                <div class="summary-metric">
+                    <span class="summary-metric-label">Success rate</span>
+                    <span id="success-rate" class="summary-metric-value">0%</span>
+                </div>
+            </div>
+            <ol id="summary-list"></ol>
+        </section>
+        <footer>
+            <p>&copy; 2025 CountryWizz by Philip Mushkov. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="js/lib/d3.min.js"></script>
+    <script src="js/lib/topojson.min.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>
