@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Trophy cup body -->
+  <path d="M44 20h40v44c0 16-8 28-20 28s-20-12-20-28V20z" fill="#FFD700" stroke="#DAA520" stroke-width="2"/>
+  <!-- Left handle -->
+  <path d="M44 28H30c-6 0-10 6-10 14s4 14 10 14h14" fill="none" stroke="#DAA520" stroke-width="4" stroke-linecap="round"/>
+  <!-- Right handle -->
+  <path d="M84 28h14c6 0 10 6 10 14s-4 14-10 14H84" fill="none" stroke="#DAA520" stroke-width="4" stroke-linecap="round"/>
+  <!-- Stem -->
+  <rect x="58" y="92" width="12" height="16" rx="2" fill="#DAA520"/>
+  <!-- Base -->
+  <rect x="40" y="108" width="48" height="8" rx="4" fill="#DAA520"/>
+  <!-- Shine -->
+  <ellipse cx="56" cy="42" rx="6" ry="14" fill="#FFF8DC" opacity="0.5"/>
+  <!-- Star -->
+  <polygon points="64,30 67,40 77,40 69,46 72,56 64,50 56,56 59,46 51,40 61,40" fill="#FFA500" opacity="0.7"/>
+</svg>

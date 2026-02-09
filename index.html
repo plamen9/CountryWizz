@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CountryWizz - Quiz Game</title>
     <link rel="stylesheet" href="css/style.css">
+    <!-- Set API base for production -->
+    <script>
+        window.COUNTRYWIZZ_API_BASE = 'https://countrywizz-multiplayer.apexapplab.workers.dev/api';
+    </script>
 </head>
 <body>
     <div class="container">
@@ -13,7 +17,7 @@
                 <h1>Welcome to CountryWizz!</h1>
                 <p>Test your knowledge of countries, capitals, flags, and airlines.</p>
             </div>
-            <div class="header-controls">
+            <div class="header-controls hidden" id="sp-header-controls">
                 <div class="scoreboard" aria-live="polite">
                     <div class="metric-chip metric-chip--correct">
                         <span class="metric-label">Correct</span>
@@ -34,52 +38,190 @@
                 </div>
             </div>
         </header>
-        <main>
-            <div id="quiz-container">
-                <div id="flashcard" class="flashcard">
-                    <div class="flashcard-inner">
-                        <div class="flashcard-front">
-                            <div class="question-media">
-                                <img id="question-image" src="" alt="Question Image" class="hidden">
-                                <img id="question-flag" src="" alt="Question flag" class="question-flag hidden">
+
+        <!-- ============================================================ -->
+        <!-- Landing Chooser                                               -->
+        <!-- ============================================================ -->
+        <section id="landing-chooser" class="landing-chooser">
+            <div class="mode-card" id="btn-single-player">
+                <div class="mode-card__icon">🌍</div>
+                <h2>Single Player</h2>
+                <p>Test your knowledge solo with unlimited questions.</p>
+            </div>
+            <div class="mode-card" id="btn-multiplayer">
+                <div class="mode-card__icon">⚔️</div>
+                <h2>Multiplayer</h2>
+                <p>Challenge a friend in real-time. First to finish wins!</p>
+            </div>
+        </section>
+
+        <!-- ============================================================ -->
+        <!-- Single Player Game (existing)                                 -->
+        <!-- ============================================================ -->
+        <div id="sp-game" class="hidden">
+            <main>
+                <div id="quiz-container">
+                    <div id="flashcard" class="flashcard">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <div class="question-media">
+                                    <img id="question-image" src="" alt="Question Image" class="hidden">
+                                    <img id="question-flag" src="" alt="Question flag" class="question-flag hidden">
+                                </div>
+                                <div id="question-text"></div>
+                                <div id="options-container">
+                                    <!-- Options will be injected here -->
+                                </div>
                             </div>
-                            <div id="question-text"></div>
-                            <div id="options-container">
-                                <!-- Options will be injected here -->
+                            <div class="flashcard-back">
+                                <h2 id="result-message"></h2>
+                                <p id="answer-details"></p>
+                                <button id="next-button">Next Question</button>
                             </div>
-                        </div>
-                        <div class="flashcard-back">
-                            <h2 id="result-message"></h2>
-                            <p id="answer-details"></p>
-                            <button id="next-button">Next Question</button>
                         </div>
                     </div>
                 </div>
-            </div>
-            <div id="map-container">
-                <svg id="world-map" width="960" height="500"></svg>
-            </div>
-        </main>
-        <section id="session-summary" class="session-summary hidden" aria-live="polite">
-            <div class="summary-header">
-                <div>
-                    <h2 id="summary-heading">Answer summary</h2>
-                    <p id="summary-subtitle">Review each response once you finish the quiz.</p>
+                <div id="map-container">
+                    <svg id="world-map" width="960" height="500"></svg>
                 </div>
-                <div class="summary-metric">
-                    <span class="summary-metric-label">Success rate</span>
-                    <span id="success-rate" class="summary-metric-value">0%</span>
+            </main>
+            <section id="session-summary" class="session-summary hidden" aria-live="polite">
+                <div class="summary-header">
+                    <div>
+                        <h2 id="summary-heading">Answer summary</h2>
+                        <p id="summary-subtitle">Review each response once you finish the quiz.</p>
+                    </div>
+                    <div class="summary-metric">
+                        <span class="summary-metric-label">Success rate</span>
+                        <span id="success-rate" class="summary-metric-value">0%</span>
+                    </div>
+                </div>
+                <ol id="summary-list"></ol>
+            </section>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- Multiplayer Lobby                                             -->
+        <!-- ============================================================ -->
+        <section id="mp-lobby" class="mp-lobby hidden">
+            <button id="mp-back-btn" class="pill-button" type="button">← Back</button>
+
+            <div id="mp-lobby-forms">
+                <div class="mp-lobby-columns">
+                    <!-- Create Room -->
+                    <form id="mp-create-form" class="mp-lobby-card">
+                        <h3>Create a Room</h3>
+                        <label for="mp-create-name">Your Name</label>
+                        <input type="text" id="mp-create-name" placeholder="Enter your name" required maxlength="20" autocomplete="off">
+                        <label for="mp-question-count">Questions</label>
+                        <select id="mp-question-count">
+                            <option value="10" selected>10</option>
+                            <option value="20">20</option>
+                            <option value="30">30</option>
+                            <option value="40">40</option>
+                            <option value="50">50</option>
+                        </select>
+                        <button type="submit" class="pill-button pill-button--primary">Create Room</button>
+                    </form>
+
+                    <div class="mp-lobby-divider"><span>or</span></div>
+
+                    <!-- Join Room -->
+                    <form id="mp-join-form" class="mp-lobby-card">
+                        <h3>Join a Room</h3>
+                        <label for="mp-join-name">Your Name</label>
+                        <input type="text" id="mp-join-name" placeholder="Enter your name" required maxlength="20" autocomplete="off">
+                        <label for="mp-join-code">Room Code</label>
+                        <input type="text" id="mp-join-code" placeholder="e.g. ABC123" required maxlength="6" autocomplete="off" style="text-transform: uppercase; font-family: monospace; font-size: 1.2rem; letter-spacing: 0.15em;">
+                        <button type="submit" class="pill-button pill-button--primary">Join Room</button>
+                    </form>
                 </div>
             </div>
-            <ol id="summary-list"></ol>
+
+            <!-- Waiting / Room state -->
+            <div id="mp-lobby-waiting" class="mp-lobby-waiting hidden">
+                <div class="room-code-pill">
+                    <span class="room-code-pill__label">Room Code</span>
+                    <span id="mp-room-code" class="room-code-pill__code">------</span>
+                </div>
+                <div id="mp-player-slots" class="mp-player-slots">
+                    <!-- Rendered dynamically -->
+                </div>
+                <button id="mp-start-btn" class="pill-button pill-button--primary hidden" type="button">Start Game</button>
+                <p id="mp-lobby-status" class="mp-lobby-status"></p>
+            </div>
         </section>
+
+        <!-- ============================================================ -->
+        <!-- Multiplayer Game                                              -->
+        <!-- ============================================================ -->
+        <section id="mp-game" class="mp-game hidden">
+            <!-- Stopwatch -->
+            <div class="mp-stopwatch-bar">
+                <span id="mp-stopwatch" class="mp-stopwatch">00:00</span>
+                <span id="mp-gap-timer" class="mp-gap-timer hidden"></span>
+                <span id="mp-bonus-chip" class="mp-bonus-chip hidden"></span>
+            </div>
+
+            <div class="mp-columns">
+                <!-- Left: My panel -->
+                <div class="mp-player-panel mp-player-panel--me">
+                    <div class="mp-panel-header">
+                        <span class="mp-panel-avatar">🧑</span>
+                        <span id="mp-my-name" class="mp-panel-name">You</span>
+                        <div class="mp-panel-stats">
+                            <span class="metric-chip metric-chip--correct"><span class="metric-label">✅</span><span id="mp-my-score">0</span></span>
+                            <span class="metric-chip metric-chip--incorrect"><span class="metric-label">❌</span><span id="mp-my-answered">0</span></span>
+                            <span class="metric-chip metric-chip--streak"><span class="metric-label">🔥</span><span id="mp-my-streak">0</span></span>
+                        </div>
+                    </div>
+                    <div id="mp-question-container" class="mp-question-container">
+                        <!-- Rendered by renderer.js -->
+                    </div>
+                    <div id="mp-reveal-banner" class="mp-reveal-banner hidden"></div>
+                    <div id="mp-waiting-overlay" class="mp-waiting-overlay hidden">
+                        <div class="mp-waiting-spinner"></div>
+                        <p>Waiting for opponent…</p>
+                    </div>
+                    <button id="mp-next-btn" class="pill-button pill-button--primary mp-next-btn hidden" type="button">Next Question →</button>
+                </div>
+
+                <!-- Center: Progress dots -->
+                <div id="mp-progress-dots" class="mp-progress-dots">
+                    <!-- Rendered dynamically -->
+                </div>
+
+                <!-- Right: Opponent panel -->
+                <div class="mp-player-panel mp-player-panel--opponent">
+                    <div class="mp-panel-header">
+                        <span class="mp-panel-avatar">🧑</span>
+                        <span id="mp-opp-name" class="mp-panel-name">Opponent</span>
+                        <div class="mp-panel-stats">
+                            <span class="metric-chip metric-chip--correct"><span class="metric-label">✅</span><span id="mp-opp-score">0</span></span>
+                            <span class="metric-chip metric-chip--incorrect"><span class="metric-label">❌</span><span id="mp-opp-answered">0</span></span>
+                            <span class="metric-chip metric-chip--streak"><span class="metric-label">🔥</span><span id="mp-opp-streak">0</span></span>
+                        </div>
+                    </div>
+                    <div class="mp-opponent-status" id="mp-opponent-status">
+                        <p>Waiting for opponent to answer…</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <footer>
             <p>&copy; 2025 CountryWizz by Philip Mushkov. All rights reserved.</p>
         </footer>
     </div>
     <script src="js/lib/d3.min.js"></script>
     <script src="js/lib/topojson.min.js"></script>
-    <script src="js/app.js"></script>
-    <script src="js/quiz.js"></script>
+    <!-- Local dev: point API to the Wrangler dev server.
+         In production (Cloudflare Pages), remove or leave unset to use same-origin /api. -->
+    <script>
+      if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+        window.COUNTRYWIZZ_API_BASE = 'http://localhost:8787/api';
+      }
+    </script>
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>
