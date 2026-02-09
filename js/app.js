@@ -1,4 +1,7 @@
-// app.js
+// app.js — ES module entry point
+
+import { buildQuestionBank, generateOptions } from './question-bank.js';
+import { initMultiplayer, showLanding, showSinglePlayer } from './multiplayer/ui.js';
 
 const CARD_REVEAL_DELAY = 2000;
 const CORRECT_FLASH_CLASS = 'answer-flash';
@@ -9,21 +12,20 @@ const QUESTION_IMAGE_CLASSES = {
 };
 const QUESTION_IMAGE_CLASS_LIST = Object.values(QUESTION_IMAGE_CLASSES);
 
-document.addEventListener('DOMContentLoaded', () => {
-        const questionImage = document.getElementById('question-image');
+    const questionImage = document.getElementById('question-image');
     const questionFlag = document.getElementById('question-flag');
-        const questionText = document.getElementById('question-text');
-        const optionsContainer = document.getElementById('options-container');
+    const questionText = document.getElementById('question-text');
+    const optionsContainer = document.getElementById('options-container');
     const correctCountEl = document.getElementById('correct-count');
     const incorrectCountEl = document.getElementById('incorrect-count');
     const streakCountEl = document.getElementById('streak-count');
     const resetButton = document.getElementById('reset-button');
     const viewAnswersButton = document.getElementById('view-answers-button');
     const successRateEl = document.getElementById('success-rate');
-        const resultMessage = document.getElementById('result-message');
-        const answerDetails = document.getElementById('answer-details');
-        const nextButton = document.getElementById('next-button');
-        const flashcard = document.querySelector('.flashcard');
+    const resultMessage = document.getElementById('result-message');
+    const answerDetails = document.getElementById('answer-details');
+    const nextButton = document.getElementById('next-button');
+    const flashcard = document.querySelector('.flashcard');
     const summarySection = document.getElementById('session-summary');
     const summaryHeading = document.getElementById('summary-heading');
     const summarySubtitle = document.getElementById('summary-subtitle');
@@ -89,7 +91,20 @@ document.addEventListener('DOMContentLoaded', () => {
                     .attr('d', path)
                     .attr('data-country-name', (d) => d?.properties?.name || 'Unknown');
 
-                startQuiz(countryDataset);
+                // Initialize multiplayer module with country data
+                initMultiplayer(countryDataset);
+
+                // Show landing chooser instead of auto-starting quiz
+                showLanding();
+
+                // Wire single-player button from landing
+                const spBtn = document.getElementById('btn-single-player');
+                if (spBtn) {
+                    spBtn.addEventListener('click', () => {
+                        showSinglePlayer();
+                        startQuiz(countryDataset);
+                    });
+                }
             })
             .catch((err) => {
                 console.error(err);
@@ -159,78 +174,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
-        function buildQuestionBank(data) {
-            const bank = [];
-            data.forEach((country) => {
-                if (country.capital && country.capital.toLowerCase() !== 'n/a') {
-                    const capitalImage = country.capitalImage || '';
-                    const flagImage = country.flagImage || '';
-                    const displayImage = capitalImage || flagImage;
-                    const fallbackImage = flagImage || capitalImage;
-                    const altText = capitalImage
-                        ? `${country.capital} landmark photo`
-                        : `${country.name} flag placeholder`;
-                    bank.push({
-                        type: 'capital',
-                        prompt: `What is the capital of ${country.name}?`,
-                        answer: country.capital,
-                        answerType: 'capital',
-                        image: displayImage,
-                        imageFallback: fallbackImage,
-                        imageAlt: altText,
-                        country: country.name,
-                        capital: country.capital,
-                        flagImage
-                    });
-                }
-
-                if (country.flagImage) {
-                    bank.push({
-                        type: 'flag',
-                        prompt: 'Which country does this flag belong to?',
-                        answer: country.name,
-                        answerType: 'country',
-                        image: country.flagImage,
-                        imageFallback: '',
-                        imageAlt: `${country.name} flag`,
-                        country: country.name
-                    });
-                }
-
-                (country.airlines || []).forEach((airline) => {
-                    bank.push({
-                        type: 'airline',
-                        prompt: `Which country is ${airline.name} from?`,
-                        answer: country.name,
-                        answerType: 'country',
-                        image: airline.logo,
-                        imageFallback: '',
-                        imageAlt: `${airline.name} airline badge`,
-                        country: country.name,
-                        airlineName: airline.name
-                    });
-                });
-            });
-
-            return shuffle(bank);
-        }
-
-        function shuffle(array) {
-            return [...array].sort(() => 0.5 - Math.random());
-        }
-
-        function getDistractors(type, correctAnswer, count) {
-            const pool = type === 'capital'
-                ? allCapitals.filter((capital) => capital !== correctAnswer)
-                : allCountries.filter((country) => country !== correctAnswer);
-            return shuffle(pool).slice(0, count);
-        }
-
-        function generateOptions(question) {
-            const options = [question.answer, ...getDistractors(question.answerType, question.answer, 3)];
-            return shuffle(options);
-        }
-
         function displayQuestion() {
             const currentQuestion = questions[currentQuestionIndex];
             if (!currentQuestion) {
@@ -248,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
             clearTimeout(cardFlipTimeout);
             flashcard.classList.remove('flipped');
 
-            const options = generateOptions(currentQuestion);
+            const options = generateOptions(currentQuestion, allCapitals, allCountries);
             renderOptions(options, currentQuestion);
         }
 
@@ -528,5 +471,3 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
         }
-
-});
